@@ -182,7 +182,7 @@ Frost、Fire control、Field manual、GHPC+ 和 Frontline。主菜单、Instant 
 
 ## 兼容
 
-- [Phase Line](LINK_PL)（任务编辑器）和 [Task Force](LINK_TF)（合作模式）。它们和本模组共用一套外观和同一个更新内容页面。Phase Line 的地雷会显示在命中镜头和命中记录里，它的任务也用本模组的加载画面。
+- [Phase Line](https://github.com/Dami1189/phase-line)（任务编辑器）和 [Task Force](https://github.com/Dami1189/ghpc-task-force)（合作模式）。它们和本模组共用一套外观和同一个更新内容页面。Phase Line 的地雷会显示在命中镜头和命中记录里，它的任务也用本模组的加载画面。
 - **Fulda Expansion Pack** 和 **Pact Increased Lethality**：试验场和装甲实验室能生成它们的载具，X 光能看到它们的反应装甲和装甲，简报图片显示的是模组改装后的载具。这些模组改装载具时留下的损坏残余，在装甲实验室和试验场里会被清理掉，所以击穿图不再有空洞，NPzK-140 的内壁也能看到。
 - **GHPC Mod Manager。**
 - 其他用同样方式做的载具模组应该也能用。如果有不能用的，请开 issue。
