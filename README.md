@@ -190,7 +190,7 @@ The mod goes online for one thing: it checks this project's GitHub releases once
 
 ## Works with
 
-- [Phase Line](LINK_PL) (mission editor) and [Task Force](LINK_TF) (co-op). They share one look and one What's new page with this mod. Phase Line's mines show in the hit cam and the Hit Log, and its missions load on this mod's loading screen.
+- [Phase Line](https://github.com/Dami1189/phase-line) (mission editor) and [Task Force](https://github.com/Dami1189/ghpc-task-force) (co-op). They share one look and one What's new page with this mod. Phase Line's mines show in the hit cam and the Hit Log, and its missions load on this mod's loading screen.
 - **Fulda Expansion Pack** and **Pact Increased Lethality**: the Proving Ground and the Armor Lab spawn their vehicles, the x-ray sees their ERA and armour, and the briefing photos show the vehicle as the mod builds it. 
 - **GHPC Mod Manager.**
 - Other vehicle mods built the same way should work. If one doesn't, open an issue.
