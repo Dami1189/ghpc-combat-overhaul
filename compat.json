@@ -1,0 +1,22 @@
+{
+  "builds": {
+    "0.1.0-alpha+20261130": {
+      "game": "0.1.0-alpha+20261130",
+      "min": "2.0.4",
+      "status": "ok"
+    },
+    "32ab8648-7ec1-43c2-b66c-830e21df79ab": {
+      "game": "0.1.0-alpha+20261130",
+      "min": "2.0.4",
+      "status": "ok"
+    }
+  },
+  "schema": 1,
+  "sha256": {
+    "2.0.4": "fc0dbe004d188f3563ca1877f9ea41ff59fc185758ad146a9aae16a4b29c18ad",
+    "2.0.5": "b15d44cb77ab2d1bbfc81767ac43177acdfcbf20ed1bcfa8df4070c00b669c46"
+  },
+  "unknown": {
+    "status": "untested"
+  }
+}
